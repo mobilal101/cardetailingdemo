@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Detailing</title>
+    <meta name="description"
+        content="The Gold Standard of Automotive Care. Premium detailing, paint correction, and ceramic coatings.">
+    <!-- Google Fonts: Montserrat (Headers) & Inter (Body) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Sticky Navigation Header -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <div class="logo">
+                <img src="hero/logo.jpg" alt="Car Detailing Logo"
+                    style="max-height: 50px; width: auto; border-radius: 4px;">
+            </div>
+            <nav class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#shop">Shop</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:555-0199" class="phone-number">555-0199</a>
+                <a href="#contact" class="btn btn-primary">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section (The Hook) -->
+        <section id="hero" class="hero">
+            <div class="video-bg-placeholder">
+                <img src="hero/car.webp" alt="Cinematic Car Detail Background">
+                <div class="overlay"></div>
+            </div>
+            <div class="container hero-content animate-on-scroll">
+                <h1>The Gold Standard of Automotive Care</h1>
+                <p class="sub-headline">Uncompromising quality and premium materials for your investment.</p>
+                <div class="hero-ctas">
+                    <a href="#pricing" class="btn btn-primary btn-large">Request a Quote</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust & Personalization Block -->
+        <section id="trust" class="trust-section animate-on-scroll">
+            <div class="container trust-grid">
+                <div class="trust-video" style="border-radius: var(--border-radius); overflow: hidden; display: flex;">
+                    <video autoplay loop muted playsinline style="width: 100%; height: auto; object-fit: cover;">
+                        <source src="hero_vid/Detailing.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="trust-content">
+                    <h2>Driven by Perfection</h2>
+                    <p>Welcome to our studio. We cater to the most discerning clientele, ensuring every vehicle leaves
+                        our care in pristine condition.</p>
+                    <div class="badges">
+                        <img src="hero/ceremic_pro.png" alt="Brand Badge: Ceramic Pro"
+                            style="max-height: 48px; width: auto;">
+                        <img src="hero/brand%20badge.png" alt="Brand Badge" style="max-height: 48px; width: auto;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Service Gallery -->
+        <section id="services" class="services-section animate-on-scroll">
+            <div class="container">
+                <h2 class="section-title">Our Expertise</h2>
+
+                <!-- Before & After Slider -->
+                <div class="before-after-container">
+                    <div class="ba-image ba-after">
+                        <!-- Simulated After Image -->
+                        <img src="hero/after.jpeg" alt="After Paint Correction (High Gloss)">
+                        <div class="label label-after">After</div>
+                    </div>
+                    <div class="ba-image ba-before">
+                        <!-- Simulated Before Image (Maybe slightly muted/scratched in reality, here just a different crop) -->
+                        <img src="hero/before.jpeg" alt="Before Paint Correction">
+                        <div class="label label-before">Before</div>
+                    </div>
+                    <div class="ba-slider"></div>
+                </div>
+
+                <!-- Core Services Cards -->
+                <div class="service-cards">
+                    <div class="service-card">
+                        <img src="hero/paint.jpeg" alt="Paint Correction">
+                        <div class="card-content">
+                            <h3>Paint Correction</h3>
+                            <p>Remove swirls, scratches, and imperfections.</p>
+                            <div class="hover-price">Starting At $499</div>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="hero/interior.jpeg" alt="Interior Detail">
+                        <div class="card-content">
+                            <h3>Interior Detail</h3>
+                            <p>Deep clean, condition, and protect all surfaces.</p>
+                            <div class="hover-price">Starting At $249</div>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="hero/window.jpeg" alt="Window Tint">
+                        <div class="card-content">
+                            <h3>Window Tint</h3>
+                            <p>Premium heat rejection and UV protection.</p>
+                            <div class="hover-price">Starting At $199</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Protection Tier Grid (Pricing Table) -->
+        <section id="pricing" class="pricing-section animate-on-scroll">
+            <div class="container">
+                <h2 class="section-title">Protection Packages</h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Bronze Tier</h3>
+                        <p class="price-desc">Standard ceramic coating.</p>
+                        <ul class="features-list">
+                            <li><span class="check">&#10003;</span> 1 Layer Top Coat</li>
+                            <li><span class="check">&#10003;</span> 2-Year Warranty</li>
+                            <li><span class="check">&#10003;</span> High Gloss Finish</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Select Bronze</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="badge">Most Popular</div>
+                        <h3>Silver Tier</h3>
+                        <p class="price-desc">Premium multi-layer protection.</p>
+                        <ul class="features-list">
+                            <li><span class="check">&#10003;</span> 1 Layer Base Coat</li>
+                            <li><span class="check">&#10003;</span> 1 Layer Top Coat</li>
+                            <li><span class="check">&#10003;</span> 5-Year Warranty</li>
+                            <li><span class="check">&#10003;</span> Extreme Hydrophobicity</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Select Silver</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Gold Tier</h3>
+                        <p class="price-desc">The ultimate lifetime armor.</p>
+                        <ul class="features-list">
+                            <li><span class="check">&#10003;</span> 4 Layers Base Coat</li>
+                            <li><span class="check">&#10003;</span> 1 Layer Top Coat</li>
+                            <li><span class="check">&#10003;</span> Lifetime Warranty</li>
+                            <li><span class="check">&#10003;</span> Self-Healing Properties</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Select Gold</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="animate-on-scroll"
+            style="padding: var(--spacing-12) 0; background-color: var(--surface-color);">
+            <div class="container">
+                <h2 class="section-title">Portfolio</h2>
+                <p style="text-align: center; color: var(--text-muted);">Explore our past projects. Gallery coming soon.
+                </p>
+            </div>
+        </section>
+
+        <!-- Shop Section -->
+        <section id="shop" class="animate-on-scroll" style="padding: var(--spacing-12) 0;">
+            <div class="container">
+                <h2 class="section-title">Shop</h2>
+                <p style="text-align: center; color: var(--text-muted);">Browse our premium car care supplies.
+                    Storefront coming soon.</p>
+            </div>
+        </section>
+
+        <!-- Social Proof & Location -->
+        <section id="social-proof" class="social-proof-section animate-on-scroll"
+            style="background-color: var(--surface-color);">
+            <div class="container container-split">
+                <!-- Wall of Love -->
+                <div class="wall-of-love">
+                    <h2>Wall of Love</h2>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Absolutely incredible work. My Porsche looks better than the day I bought it."</p>
+                        <div class="customer-info">
+                            <img src="hero/john.png" alt="John D."
+                                style="width: 48px; height: 48px; object-fit: cover; border-radius: 50%;">
+                            <span>John D. - Porsche 911</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"The PPF installation is seamless. You can't even tell it's there. Highly recommend."</p>
+                        <div class="customer-info">
+                            <img src="hero/sarah.jpeg" alt="Sarah M."
+                                style="width: 48px; height: 48px; object-fit: cover; border-radius: 50%;">
+                            <span>Sarah M. - Tesla Model S</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minimalist Map & FAQ -->
+                <div class="faq-map-container">
+                    <div class="map-placeholder">
+                        <img src="hero/web.jpeg" alt="Service Area Map">
+                    </div>
+                    <div class="faq-accordion">
+                        <div class="faq-item">
+                            <button class="faq-btn">How long does a ceramic coating take? <span
+                                    class="icon">+</span></button>
+                            <div class="faq-content">
+                                <p>Usually between 2 to 3 days depending on the necessary paint correction.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-btn">Do you offer mobile detailing? <span class="icon">+</span></button>
+                            <div class="faq-content">
+                                <p>We operate exclusively out of our climate-controlled studio to ensure perfect
+                                    results.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-col brand">
+                <img src="hero/logo.jpg" alt="Car Detailing Logo"
+                    style="max-height: 40px; width: auto; border-radius: 4px;">
+                <p>Curating automotive perfection for the discerning enthusiast.</p>
+            </div>
+            <div class="footer-col links">
+                <h4>Quick Links</h4>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#shop">Shop</a>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Join our Newsletter" aria-label="Join our Newsletter">
+                    <button type="submit">→</button>
+                </form>
+            </div>
+            <div class="footer-col contact">
+                <h4>Contact Us</h4>
+                <p>123 Perfection Way, Suite 100<br>Automotive City, ST 90210</p>
+                <a href="mailto:info@luxauto.com">info@luxauto.com</a>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                </div>
+            </div>
+            <div class="footer-col hours">
+                <h4>Hours</h4>
+                <table>
+                    <tr>
+                        <td>Mon-Fri:</td>
+                        <td>8am - 6pm</td>
+                    </tr>
+                    <tr>
+                        <td>Sat:</td>
+                        <td>9am - 2pm</td>
+                    </tr>
+                    <tr>
+                        <td>Sun:</td>
+                        <td>Closed</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <div>
+                <p>&copy; 2026 Lux Auto. Designed for Perfection.</p>
+                <p
+                    style="margin-top: var(--spacing-2); font-size: 0.95rem; color: var(--accent-color); font-weight: 600; font-style: italic; letter-spacing: 0.5px;">
+                    ⚠ Note: This website is for learning and demonstration purposes only.
+                </p>
+            </div>
+            <a href="#">Privacy Policy</a>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <a href="tel:555-0199" class="mobile-sticky-cta" aria-label="Call Us">
+        <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z">
+            </path>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
